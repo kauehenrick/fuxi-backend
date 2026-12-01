@@ -19,6 +19,7 @@ A API fica em `http://localhost:8000/api`; o health check é `http://localhost:8
 
 - [Arquitetura e contrato HTTP](docs/API.md)
 - [Execução local detalhada](docs/EXECUCAO-LOCAL.md)
+- [Frontend (React)](https://github.com/kauehenrick/fuxi-manage): interface para gerenciamento do acervo.
 
 ## Comandos
 
